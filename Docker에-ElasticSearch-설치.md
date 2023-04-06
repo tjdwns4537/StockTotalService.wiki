@@ -46,7 +46,7 @@
 <img width="931" alt="스크린샷 2023-04-06 오후 12 41 38" src="https://user-images.githubusercontent.com/63576379/230266637-d814b12f-f3be-453a-8e67-068b6a3e82ec.png">
 
 
-## 실행, 중지, 제거
+## docker compse 실행, 중지, 제거
 
 - docker-compose -f docker-compose.yml up -d
 - docker-compose -f docker-compose.yml stop
@@ -58,6 +58,3 @@
 - chrome 127.0.0.1:9200
 - chrome 127.0.0.1:5601
 - chrome 127.0.0.1:9000
-
-
-
