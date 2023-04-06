@@ -58,3 +58,8 @@
 - chrome 127.0.0.1:9200
 - chrome 127.0.0.1:5601
 - chrome 127.0.0.1:9000
+
+
+## 로그 확인
+
+- docker logs -f kibana
